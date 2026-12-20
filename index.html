@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pagamento aprovado — oferta especial</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:"Poppins",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#2E3A4B;background:#FFF8F0;line-height:1.5}
+.top{background:#2AA39A;color:#fff;text-align:center;padding:14px 16px;font-weight:600}
+.wrap{max-width:920px;margin:0 auto;padding:32px 20px 56px}
+.eyebrow{display:inline-block;background:#2E3A4B;color:#fff;border-radius:30px;padding:6px 16px;font-size:13px;letter-spacing:.14em;font-weight:600}
+h1{font-size:clamp(28px,5vw,42px);line-height:1.15;margin:18px 0 8px}
+h1 em{color:#8E7CC3;font-family:Georgia,"Lora",serif}
+.lead{font-size:18px;color:#53606F;margin:0 0 28px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center}
+.grid img{width:100%;height:auto;border-radius:18px;box-shadow:0 18px 40px rgba(46,58,75,.15)}
+ul{list-style:none;padding:0;margin:0 0 22px}
+li{display:flex;gap:12px;padding:7px 0;font-size:17px}
+li:before{content:"✓";flex:none;width:24px;height:24px;border-radius:50%;background:#8E7CC3;color:#fff;font-size:14px;display:flex;align-items:center;justify-content:center;margin-top:2px}
+.price{font-size:40px;font-weight:700;color:#F06D5B;margin:6px 0 2px}
+.price small{display:block;font-size:14px;font-weight:500;color:#7A8797}
+.cta{margin-top:20px}
+cakto-upsell-accept{display:block;margin-top:20px}
+cakto-upsell-accept::part(button){display:block;width:100%;border:0;border-radius:14px;background:#2AA39A;color:#fff;font:700 18px/1.2 inherit;font-family:inherit;padding:18px 20px;cursor:pointer;box-shadow:0 10px 24px rgba(42,163,154,.35)}
+cakto-upsell-reject{display:block;text-align:center;margin-top:14px;font-size:14px;color:#7A8797;text-decoration:underline;cursor:pointer}
+.note{margin-top:28px;font-size:13px;color:#7A8797;text-align:center}
+@media(max-width:720px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="top">✓ Pagamento aprovado! Seu Planner Professor(a) 2027 já está liberado.</div>
+<div class="wrap">
+  <span class="eyebrow">OFERTA PARA QUEM ACABOU DE COMPRAR</span>
+  <h1><em>Kit</em> Primeira Semana de Aula</h1>
+  <p class="lead">Deixe a sala pronta antes do primeiro dia, com tudo para imprimir.</p>
+  <div class="grid">
+    <img src="kit.png" alt="Kit Primeira Semana de Aula — 36 páginas para imprimir">
+    <div>
+      <ul>
+        <li>36 páginas para imprimir</li>
+        <li>Carta para as famílias e checklist da professora</li>
+        <li>Cartaz e faixa de boas-vindas</li>
+        <li>Crachás, plaquinhas de mesa e chamadinha</li>
+        <li>Combinados da sala: cartaz e 10 cartões ilustrados</li>
+        <li>Lembrancinhas e atividades da primeira semana</li>
+      </ul>
+      <div class="price">R$ 9,90<small>pagamento único · para Educação Infantil e Anos Iniciais</small></div>
+      <div class="cta">
+<cakto-upsell-buttons>
+  <cakto-upsell-accept bg-color="#2AA39A" text-color="#ffffff" upsell-accept-url="members_area" offer-id="378pf9o" offer-type="upsell" upsell-reject-url="members_area">Sim, quero o Kit por apenas R$ 9,90!</cakto-upsell-accept>
+  <cakto-upsell-reject upsell-reject-url="members_area">Não, obrigada. Quero ir para os meus arquivos</cakto-upsell-reject>
+</cakto-upsell-buttons>
+<script type="text/javascript" src="https://caktoscripts.nyc3.cdn.digitaloceanspaces.com/upsell.js"></script>
+      </div>
+    </div>
+  </div>
+  <p class="note">Esta oferta aparece só agora, depois da sua compra. Seu planner continua liberado, aceitando ou não.</p>
+</div>
+</body>
+</html>
